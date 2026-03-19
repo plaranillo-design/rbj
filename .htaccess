@@ -1,0 +1,9 @@
+# Add MIME type for GLB files
+AddType model/gltf-binary .glb
+
+# Enable CORS for GLB files
+<Files "*.glb">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET, OPTIONS"
+    Header set Access-Control-Allow-Headers "Range"
+</Files>
